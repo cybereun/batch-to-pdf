@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Paperflow</RootNamespace>
+    <AssemblyName>한 번에 PDF</AssemblyName>
+    <AssemblyTitle>한 번에 PDF</AssemblyTitle>
+    <Product>한 번에 PDF</Product>
+    <Version>1.0.0</Version>
+    <Description>로컬 문서 PDF 변환</Description>
+    <ApplicationIcon>paperflow.ico</ApplicationIcon>
+  </PropertyGroup>
+</Project>
