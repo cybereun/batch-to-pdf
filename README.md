@@ -2,18 +2,18 @@
 
 [![Developer · Cybereun](https://img.shields.io/badge/Developer-Cybereun-205A45?logo=github&logoColor=white)](https://github.com/cybereun)
 
-**한 번에 PDF**(`batch-to-pdf`)는 한글, 엑셀, 파워포인트, 워드 문서를 개별 또는 일괄 변환하는 Windows 앱입니다. 파일마다 PDF 한 개를 만들고, 선택한 폴더에 저장합니다. 변환은 이 PC에서 이루어집니다.
+**한 번에 PDF**(`batch-to-pdf`)는 설치 없이 실행하는 **Windows x64 포터블 앱**입니다. 한글, 엑셀, 파워포인트, 워드 문서를 개별 또는 일괄 변환해 선택한 폴더에 PDF로 저장합니다. 변환은 이 PC에서 이루어집니다.
 
 ## 실행 화면
 
 ![한 번에 PDF 앱에 예시 문서 네 개를 추가한 모습](docs/images/app-screenshot.jpg)
 
-## 설치 및 실행
+## 포터블 버전 다운로드 및 실행
 
 1. 비공개 저장소에 접근할 수 있는 GitHub 계정으로 로그인한 뒤 릴리즈 페이지를 엽니다. [GitHub Releases](https://github.com/cybereun/batch-to-pdf/releases/latest)
 2. 릴리즈 하단의 **Assets**에서 Windows x64 실행 파일을 다운로드합니다. v1.0.0 파일 이름은 `batch-to-pdf-v1.0.0-win-x64.exe`입니다.
-3. 다운로드한 `.exe`를 더블클릭합니다. 실행 파일에 .NET 런타임이 포함되어 있으므로 별도의 설치 과정 없이 바로 사용할 수 있습니다.
-4. 변환할 형식에 맞는 프로그램이 PC에 설치되어 있는지 아래 표에서 확인합니다. 앱의 **도움말**에서도 각 프로그램의 설치 상태를 확인할 수 있습니다.
+3. 다운로드한 `.exe`를 더블클릭합니다. 실행 파일에 .NET 런타임이 포함되어 있으며, 원하는 폴더에 옮겨 바로 실행할 수 있습니다.
+4. **변환에 필요한 프로그램을 확인합니다.** HWP·HWPX를 변환하려면 한컴오피스 한글이, 엑셀·파워포인트·워드 문서를 변환하려면 해당 Microsoft Office 데스크톱 앱이 PC에 설치되어 있어야 합니다. 앱의 **도움말**에서도 설치 상태를 확인할 수 있습니다.
 
 ## 사용법
 
